@@ -1,3 +1,5 @@
+# aws_ec2_tag is a Terraform AWS provider resource used to manage tags on supported EC2-related resources, including VPCs, subnets, security groups,
+# and network interfaces.
 # -------------------------------------------------------------------
 # Public Subnet Tags for EKS Load Balancer Support
 # -------------------------------------------------------------------
