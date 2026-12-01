@@ -1,5 +1,8 @@
 # ------------------------------------------------------------------------------
 # IAM Role for EKS Control Plane
+# This IAM role is the EKS Cluster Role. The trust policy allows the AWS EKS service (eks.amazonaws.com) to assume the role using sts:AssumeRole.
+# After attaching policies to this role, EKS uses those permissions to manage cluster resources such as networking, load balancers, security groups,
+# and other AWS integrations.
 # This role is assumed by the EKS service to manage the control plane resources
 # ------------------------------------------------------------------------------
 resource "aws_iam_role" "eks_cluster" {
